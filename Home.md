@@ -1,5 +1,7 @@
 Welcome to the QuickShop-Hikari wiki!
 
+* This page still work in progress! *
+
 * Installation
   * Install QuickShop
   * Install Compatibility Modules
@@ -25,8 +27,9 @@ Welcome to the QuickShop-Hikari wiki!
     * Performance Optimizer
     * Ongoing Fee
     * Stacking
-    * Sound for clicking
+    * Sounds
     * Item Matcher Tweaks
+      * ItemMeta tweaks
     * Advanced
       * Custom Item Stacksize
     * Unlimited
