@@ -9,3 +9,12 @@ A good news is we can tweak them by manual:
 And now should looks fine :)
 
 <img width="724" alt="屏幕截图 2022-02-21 151821" src="https://user-images.githubusercontent.com/30802565/154907020-03d3ef55-f580-4a1e-9d97-20c438599b13.png">
+
+## Developer API
+
+You could register them by call QuickShop API:
+
+```java
+QuickShopAPI.registerLocalizedTranslationKeyMapping("ecoenchants:enchantment.damage_artifact","Damage Artifact");
+
+```
