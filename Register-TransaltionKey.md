@@ -15,6 +15,7 @@ And now should looks fine :)
 You could register them by call QuickShop API:
 
 ```java
-QuickShopAPI.registerLocalizedTranslationKeyMapping("ecoenchants:enchantment.damage_artifact","Damage Artifact");
+QuickShopAPI api = ....
+api.registerLocalizedTranslationKeyMapping("ecoenchants:enchantment.damage_artifact","Damage Artifact");
 
 ```
