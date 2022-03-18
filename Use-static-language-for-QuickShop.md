@@ -7,9 +7,14 @@ But we know some servers don't need this feature and want to use the same langua
 Open `config.yml` and search `game-language`, then change it to what language you want to use.
 
 ```yaml
-#This language will used by Item Name, Enchantment Name,
-#and Potion Effect Name or the text on the shop info sign (nbtapi not installed) and other them related position.
-#Use default will use your system language.
+#Set the default language code the plugin should use, it will apply to:
+#Item Name
+#Enchantment Name,
+#Potion Effect Name
+#The text on the shop info sign (If NBTApi not installed)
+#And other default language related text.
+#Set it to default will use your system language.
+#You can find the valid language code in your client language settings, like en_us
 game-language: YOUR LOCALE CODE HERE
 ```
 
@@ -18,11 +23,13 @@ game-language: YOUR LOCALE CODE HERE
 Search `enabled-languages` and modify it.
 
 ```yaml
-#Choose which languages should enabled
-#Any client connect to server that using disabled language, will fallback to en-US language
-#Set to -'*' to enable all available languages
-#The language files will automatically update thorough Crowdin OTA system.
-#If you want custom the language file, use language override system.
+#Choose which languages should be enabled
+#Any client connect to server that using disabled language, will fallback to game-language option there
+#Set to - '*' to enable all available languages
+#The language files will automatically update thorough Crowdin OTA system, you can translate it there:
+#https://crowdin.com/project/quickshop-reremake
+#If you want custom the language file, use language override system:
+#https://github.com/Ghost-chu/QuickShop-Hikari/wiki/Use-translation-override-system
 enabled-languages: 
 - YOUR LOCALE CODE HERE
 ```
