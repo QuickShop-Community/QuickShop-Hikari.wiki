@@ -1,10 +1,11 @@
 QuickShop-Hikari will automatically create some tables.
 
 ## qs_shops
-The table `qs_shops` stores shop metadata which contains position, amount, tax, tax account, extra, etc. This table is the most important tables in QuickShop.
+The table `qs_shops` stores shop metadata which contains position, amount, tax, tax account, extra, etc. This table is the most important table in QuickShop.
 
 ## qs_messages
-The table `qs_messages` stores player offline messages including transaction notify out-of-stock/space notify, and staff notifies.
+The table `qs_messages` stores player offline messages including transaction notify out-of-stock/space notify, and staff notifies.  
+Once messages are successfully sent to players or out-of-date, messages will purge.
 
 ## qs_metrics
 The table `qs_metrics` was added by Hikari which stores every transaction detail.
