@@ -26,7 +26,7 @@ Copy the key and values from the original translation to override the file, then
 
 It also supports overriding the text in the section.
 
-Translation support [MineDown Syntax](https://github.com/Phoenix616/MineDown#syntax)  [MiniMessage](https://docs.adventure.kyori.net/minimessage/)
+Translation support [MiniMessage](https://docs.adventure.kyori.net/minimessage/)
 
 ## Make it work
 
