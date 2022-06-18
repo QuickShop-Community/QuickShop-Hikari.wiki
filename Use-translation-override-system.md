@@ -14,11 +14,13 @@ Search your locale and click in, then download the translation.
 
 Go to your locale OTA override folder:
 
-`MINECRAFT_SERVER_ROOT/plugins/QuickShop-Hikari/override/LOCALE_CODE/messages.json`
+`MINECRAFT_SERVER_ROOT/plugins/QuickShop-Hikari/override/LOCALE_CODE/messages.yml`
 
-You should find a blank JSON format file, open it.
+You should find a blank YAML format file, open it.
 
 Copy the key and values from the original translation to override the file, then you can edit it what you want.
+
+*Picture is outdated, we're now using YAML syntax.*
 
 ![a1PtHRgB7eSTXcV](https://user-images.githubusercontent.com/30802565/154739170-7952aa26-da49-4ae0-9924-02022fe15417.png)
 
