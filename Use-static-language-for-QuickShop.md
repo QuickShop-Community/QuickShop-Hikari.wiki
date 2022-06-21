@@ -1,4 +1,4 @@
-Since QuickShop v5, we now support adaptive language selecting.
+we now support adaptive language selecting.
 
 But we know some servers don't need this feature and want to use the same languages for all players, so there are steps to switch to static language.
 
