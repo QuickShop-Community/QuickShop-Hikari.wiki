@@ -2,11 +2,9 @@ QuickShop-Hikari have a *Protection Listener Filter* that allow user bypass any 
 
 ## Listener bypass
 If you received QuickShop alert that may conflicting, you should seen a message like this:
-```
-(AdminOnly) <SOMEPLUGIN> denied
-  the permission checks, If this not excepted, try add <LISTENER> to
-  listener blacklist. <gray>Configure Guide: https://github.com/Ghost-chu/QuickShop-Hikari/wiki/Use-protection-listener-filter
-```
+
+> (AdminOnly) \<SOMEPLUGIN\> denied the permission checks, If this not excepted, try add \<LISTENER\> to listener blacklist. Configure Guide: https://github.com/Ghost-chu/QuickShop-Hikari/wiki/Use-protection-listener-filter
+
 
 You can add that listener to there:
 
