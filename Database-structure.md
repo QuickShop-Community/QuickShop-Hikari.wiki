@@ -1,19 +1,34 @@
 QuickShop-Hikari will automatically create some tables.
 
+## qs_data
+The most important table that stores metadata for shops, including owner, staff, price, item, unlimited, etc.
+Not included: Location
+
 ## qs_shops
-The table `qs_shops` stores shop metadata which contains position, amount, tax, tax account, extra, etc. This table is the most important table in QuickShop.
+This table is a mapping table that stores the data-id <-> shop-id mapping relations.
+Multiple shops can share one data record to save database space and save query costs.
 
-## qs_messages
-The table `qs_messages` stores player offline messages including transaction notify out-of-stock/space notify, and staff notifies.  
-Once messages are successfully sent to players or out-of-date, messages will purge.
+## qs_shop_map
+This table is a mapping table that stores shop-id <-> world pos cord mapping relations.
+Used for shop loading and shop location parse.
 
-## qs_metrics
-The table `qs_metrics` was added by Hikari which stores every transaction detail.
-
-## qs_external_cache
-The table `qs_external_cache` will store the shop space and stock data, But it is unused in QuickShop, we will calculate them in real-time, so this table is designed for web ui.
+## qs_metadata
+This table records some metadata about the database like database schema version, etc.
 
 ## qs_players
-The table `qs_players` stores player locales last online for sending correct offline messages. In future, this table may contain more data about player.
+This table records player metadata used by QuickShop-Hikari like the last used player's locale, so we can send correct offline messages to offline players.
 
- 
+## qs_external_cache
+This table's data is not used by QuickShop-Hikari but WebUI (if somebody writes one for Hikari aha), you can read stock or space from this table.
+
+## qs_log_purchase
+[BETA] When the logging method was set to the database, purchase-related things will record in this table.
+
+## qs_transaction
+[BETA] When the logging method was set to the database, transaction-related things will record in this table.
+
+## qs_log_changes
+[BETA] When the logging method was set to the database, shop-changes-related things will record in this table.
+
+## qs_log_others
+[BETA] When the logging method was set to the database, any things not belong above will record in this table.
