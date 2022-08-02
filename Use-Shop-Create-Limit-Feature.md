@@ -1,6 +1,6 @@
-QuickShop-Hikari Rank limit feature allows you to control how many shops players can create.
+QuickShop-Hikari Rank limit feature allows you to control how many shops a player can create.
 
-Limit feature are disabled by default, if you want use limit feature, check the `plugins/QuickShop-Hikari/config.yml ` 
+This feature is disabled by default, to enable it, go to `plugins/QuickShop-Hikari/config.yml`
 
 ## For example:
 ```yaml
