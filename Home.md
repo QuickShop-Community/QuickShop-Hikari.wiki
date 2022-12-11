@@ -2,6 +2,23 @@ New Documents link!
 See here  
 https://ghost-chu.github.io/QuickShop-Hikari-Documents/  
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Welcome to the QuickShop-Hikari wiki!
 
 * This page still work in progress! *
