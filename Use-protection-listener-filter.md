@@ -1,3 +1,9 @@
+# This article has been move to new location!
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/protection-checker#resolve-the-plugin-conflicting
+
+---
+
 QuickShop-Hikari have a *Protection Listener Filter* that allow user bypass any plugin listener to avoid possible conflicts.
 
 ## Listener bypass
