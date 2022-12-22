@@ -1,3 +1,9 @@
+# This article has been moved to new location!
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/localization#force-to-use-single-language
+
+---
+
 we now support adaptive language selecting.
 
 But we know some servers don't need this feature and want to use the same languages for all players, so there are steps to switch to static language.
