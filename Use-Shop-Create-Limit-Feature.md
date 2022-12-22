@@ -1,3 +1,9 @@
+# This article has been moved to new location!
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/ranks
+
+---
+
 QuickShop-Hikari Rank limit feature allows you to control how many shops a player can create.
 
 This feature is disabled by default, to enable it, go to `plugins/QuickShop-Hikari/config.yml`
