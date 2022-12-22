@@ -1,3 +1,9 @@
+# This article has been moved to new location!
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/shop-basic#turn-a-shop-to-buying-mode
+
+---
+
 ## SELLING
 
 Selling shop sold the items to players and gain money from players to owner.
