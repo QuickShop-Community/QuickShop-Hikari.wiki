@@ -1,3 +1,9 @@
+# This article has been moved to new location
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/adminshop
+
+---
+
 ## Unlimited Shop
 
 The unlimited shop can selling and buying unlimited item to/from players.  
