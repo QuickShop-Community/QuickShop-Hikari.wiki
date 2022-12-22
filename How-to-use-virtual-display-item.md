@@ -1,3 +1,9 @@
+# This article has been moved to new location
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/display-system#virtual-displayitem
+
+---
+
 ## Download Requires Plugin
 You need to install the latest [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) to enable this feature
 ## How to set
