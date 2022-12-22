@@ -1,3 +1,9 @@
+# This article has been moved to new location!
+
+See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/localization#customize-translations
+
+---
+
 QuickShop uses the *Translation Override* system to process the translations.
 
 Translation Override system allows QuickShop to use translations in both cloud service and local customization files.
