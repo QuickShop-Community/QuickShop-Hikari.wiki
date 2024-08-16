@@ -1,6 +1,6 @@
 # This article has been moved to new location!
 
-See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/localization#force-to-use-single-language
+See: https://quickshop-community.github.io/QuickShop-Hikari-Documents/docs/modules/localization#force-to-use-single-language
 
 ---
 
