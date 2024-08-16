@@ -1,6 +1,6 @@
 # This article has been moved to new location
 
-See: https://ghost-chu.github.io/QuickShop-Hikari-Documents/docs/modules/shops/display-system#virtual-displayitem
+See: https://quickshop-community.github.io/QuickShop-Hikari-Documents/docs/modules/shops/display-system#virtual-displayitem
 
 ---
 
